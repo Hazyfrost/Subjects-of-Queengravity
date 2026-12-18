@@ -1,0 +1,54 @@
+# Dependencies & caches
+node_modules/
+.vitest/
+coverage/
+.eslintcache
+.tsbuildinfo
+
+# Logs & test/debug outputs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+offline_install*.log
+out.log
+_vitest_out.txt
+dbg*.cjs
+dbg*.js
+_dbg*.cjs
+test-results/
+playwright-report/
+
+# Secrets & local env/runtime data
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+hub-state.json
+analytics.json
+providers.json
+workbuddy-state.json
+workbuddy-models.json
+*.bak
+*.tmp
+scratch/
+tmp/
+
+# OS & IDE metadata
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Compiled test mocks
+dist/__mocks__/
+dist/*.test.js
+dist/**/*.test.js
+
+# Release tarballs/zips
+*.tgz
+*.zip
+
+# Migrated local data copies (relocated runtime data)
+data/

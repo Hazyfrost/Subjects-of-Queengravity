@@ -1,0 +1,6 @@
+{
+  "name": "antigravity-subagent-hub",
+  "displayName": "Antigravity Subagent Hub",
+  "version": "1.0.0",
+  "description": "Subagent routing, HUD policy lock compliance, and anti-recursion rules bundled with Subjects of Queengravity."
+}

@@ -1,0 +1,58 @@
+{
+  "name": "subjects-of-queengravity",
+  "productName": "Subjects of Queengravity",
+  "version": "0.2.0",
+  "description": "Subjects of Queengravity — Antigravity 2.41.x Subagent Hub, DeepSeek HUD, and Electron addon patch",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Hazyfrost/Subjects-of-Queengravity"
+  },
+  "homepage": "https://github.com/Hazyfrost/Subjects-of-Queengravity",
+  "license": "Apache-2.0",
+  "main": "dist/desktop.js",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "build": "npx tsc && node scripts/bundle-hud.mjs",
+    "dev": "npx tsc --watch",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "npx eslint src/**/*.ts",
+    "lint:fix": "npx eslint src/**/*.ts --fix",
+    "format": "npx prettier --write \"src/**/*.ts\"",
+    "format:check": "npx prettier --check \"src/**/*.ts\"",
+    "clean": "npx tsc --build --clean",
+    "deploy": "node scripts/deploy.mjs",
+    "hash:check": "node scripts/hash_check.mjs",
+    "patch:check": "node scripts/deploy.mjs --check",
+    "patch:restore": "node scripts/deploy.mjs --restore",
+    "hub:mcp": "node scripts/hub-mcp-server.mjs",
+    "hub:mcp:install": "node scripts/hub-mcp-install.mjs",
+    "hub:plugin:install": "node scripts/hub-plugin-install.mjs apply",
+    "hub:plugin:status": "node scripts/hub-plugin-install.mjs status",
+    "auto:status": "node scripts/auto-adapt.mjs --status",
+    "auto:apply": "node scripts/auto-adapt.mjs --apply",
+    "auto:install": "node scripts/auto-adapt.mjs --install",
+    "auto:uninstall": "node scripts/auto-adapt.mjs --uninstall"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.1",
+    "chrome-devtools-mcp": "^1.12.0",
+    "electron-log": "^5.4.3",
+    "electron-updater": "^6.8.11",
+    "shell-env": "^4.0.3"
+  },
+  "devDependencies": {
+    "@electron/asar": "4.3.0",
+    "@types/node": "^25.9.1",
+    "@typescript-eslint/eslint-plugin": "^8.44.1",
+    "@typescript-eslint/parser": "^8.44.1",
+    "eslint": "^9.33.0",
+    "eslint-config-prettier": "^10.1.8",
+    "jsdom": "^29.1.1",
+    "prettier": "^3.6.2",
+    "typescript": "^6.0.3",
+    "vitest": "^4.1.12"
+  }
+}
